@@ -1,0 +1,11 @@
+grades: {}
+players: {}
+presets: {}
+temporaryGrades: {}
+playerGhosts: {}
+adminGhosts: {}
+sanctions: {}
+settings:
+  staffLogToFile: true
+  staffLogToChat: true
+logs: {}

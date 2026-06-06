@@ -1,0 +1,31 @@
+name: GradSystem
+version: 1.7.0
+main: fr.paul.grad.GradPlugin
+api-version: '1.21.11'
+author: Paul
+description: Systeme de grades securise avec permissions, ghost, presets, temporaires et logs staff
+
+commands:
+  grad:
+    description: Gestion des grades
+    usage: /grad
+  gradelist:
+    description: Voir les grades
+    usage: /gradelist [grade]
+  gradorder:
+    description: Change l'ordre de tes grades
+    usage: /gradorder <grade1> <grade2> ...
+  gradeghost:
+    description: Cache un de tes grades ghostables
+    usage: /gradeghost <grade>
+  gradeunghost:
+    description: Re-affiche un de tes grades ghostables
+    usage: /gradeunghost <grade>
+
+permissions:
+  grad.admin:
+    description: Permission admin du plugin
+    default: op
+  grad.view:
+    description: Permission lecture des grades
+    default: false

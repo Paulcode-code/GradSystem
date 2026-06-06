@@ -1,0 +1,16 @@
+plugins {
+    id 'java'
+}
+
+group = 'fr.paul'
+version = '1.7.0'
+
+dependencies {
+    compileOnly 'io.papermc.paper:paper-api:1.21.11-R0.1-SNAPSHOT'
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
