@@ -1,0 +1,59 @@
+=== GRADSYSTEM V1.8 ===
+
+/grad create <grade> <couleur> <true|false>
+/grad delete <grade>
+/grad rename <ancien> <nouveau>
+/grad color <grade> <couleur>
+/grad list
+/grad list <grade>
+/grad infoplayer <joueur>
+/grad audit <joueur>
+/grad history <joueur>
+
+/grad add <joueur|selecteur> <grade>
+/grad add <joueur|selecteur> <grade> <durée>
+/grad remove <joueur|selecteur> <grade>
+
+/grad ghost <joueur|selecteur> <grade>
+/grad unghost <joueur|selecteur> <grade>
+/gradeghost <grade>
+/gradeunghost <grade>
+/gradorder <grade1> <grade2> ...
+
+/grad permit <grade|*|*[no:admin]|*[only:x,y]> <règle>
+/grad unpermit <grade> <règle>
+
+Règles :
+allow:*
+allow:/commande
+deny:/commande
+allowexact:/commande exacte
+denyexact:/commande exacte
+allowplugin:nomduplugin
+denyplugin:nomduplugin
+allowdatapack:nomdudatapack
+denydatapack:nomdudatapack
+allowread:true
+allowread:false
+
+Presets :
+/grad preset create <nom>
+/grad preset permit <preset> <règle>
+/grad preset apply <preset> <grade>
+
+Sanctions :
+/grad ban <joueur> <raison>
+/grad tempban <joueur> <durée> <raison>
+/grad banip <joueur|ip> <raison>
+/grad tempbanip <joueur|ip> <durée> <raison>
+/grad kick <joueur> <raison>
+
+Sécurité V1.8 :
+- tempban corrigé
+- namespaces corrigés : deny:/stop bloque /minecraft:stop
+- /execute ... run ... vérifié
+- command blocks vérifiés à l'exécution et vidés si interdits
+- grades affichés au-dessus de la tête
+- /grad audit
+- /grad history
+- stafflog propre

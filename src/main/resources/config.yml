@@ -1,11 +1,13 @@
 grades: {}
 players: {}
-presets: {}
 temporaryGrades: {}
+presets: {}
 playerGhosts: {}
 adminGhosts: {}
-sanctions: {}
+commandBlockOwners: {}
+sanctions:
+  tempBans: {}
+  tempIpBans: {}
 settings:
   staffLogToFile: true
   staffLogToChat: true
-logs: {}

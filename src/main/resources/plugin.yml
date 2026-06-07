@@ -1,9 +1,9 @@
 name: GradSystem
-version: 1.7.0
+version: 1.8.0
 main: fr.paul.grad.GradPlugin
 api-version: '1.21.11'
 author: Paul
-description: Systeme de grades securise avec permissions, ghost, presets, temporaires et logs staff
+description: Systeme de grades securise
 
 commands:
   grad:
@@ -16,10 +16,10 @@ commands:
     description: Change l'ordre de tes grades
     usage: /gradorder <grade1> <grade2> ...
   gradeghost:
-    description: Cache un de tes grades ghostables
+    description: Masque un de tes grades ghostable
     usage: /gradeghost <grade>
   gradeunghost:
-    description: Re-affiche un de tes grades ghostables
+    description: Réaffiche un de tes grades ghostable
     usage: /gradeunghost <grade>
 
 permissions:
